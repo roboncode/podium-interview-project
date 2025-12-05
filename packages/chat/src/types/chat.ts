@@ -1,0 +1,23 @@
+export interface Message {
+  id: string
+  role: 'user' | 'assistant'
+  content: string
+  createdAt: Date
+}
+
+export interface Conversation {
+  id: string
+  title: string
+  agentId: string
+  threadId: string
+  resourceId: string
+  messages: Message[]
+  createdAt: Date
+  updatedAt: Date
+}
+
+export interface Agent {
+  id: string
+  name: string
+  description?: string
+}
